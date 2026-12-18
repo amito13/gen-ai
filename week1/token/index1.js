@@ -14,7 +14,7 @@ export async function getGroqChatCompletion() {
     messages: [
       {
         role: "user",
-        content: "hey how are you, what's your name??" 
+        content: "hey how are you, give me the resp in json format"
       }
     ],
     model: "openai/gpt-oss-20b",
